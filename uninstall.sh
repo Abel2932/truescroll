@@ -1,14 +1,14 @@
 #!/bin/sh
-# Removes MouseFix and stops it from starting at login.
-#   curl -fsSL https://raw.githubusercontent.com/Abel2932/mousefix/main/uninstall.sh | sh
-BIN="MouseFix.app/Contents/MacOS/MouseFix"
+# Removes TrueScroll and stops it from starting at login.
+#   curl -fsSL https://raw.githubusercontent.com/Abel2932/truescroll/main/uninstall.sh | sh
+BIN="TrueScroll.app/Contents/MacOS/TrueScroll"
 for dir in "$HOME/Applications" /Applications; do
-    if [ -d "$dir/MouseFix.app" ]; then
+    if [ -d "$dir/TrueScroll.app" ]; then
         "$dir/$BIN" --unregister 2>/dev/null || true   # remove it from Login Items
         pkill -f "$dir/$BIN" 2>/dev/null || true
-        rm -rf "$dir/MouseFix.app"
+        rm -rf "$dir/TrueScroll.app"
     fi
 done
-defaults delete com.mousefix.app 2>/dev/null || true   # its settings
-echo "MouseFix removed. You can also remove it from Accessibility"
+defaults delete com.truescroll.app 2>/dev/null || true   # its settings
+echo "TrueScroll removed. You can also remove it from Accessibility"
 echo "in System Settings > Privacy & Security."

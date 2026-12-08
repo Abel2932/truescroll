@@ -1,11 +1,11 @@
-# MouseFix
+# TrueScroll
 
-A small menu bar app for Macs that fixes jumpy scroll wheels on third-party mice.
+A small menu bar app for Macs that stops your game hotbar from scrolling the wrong way, and fixes jumpy scroll wheels on third-party mice.
 
 Cheap mouse wheels often send a stray tick the wrong way, so pages jerk back and forth and
 the Minecraft hotbar jumps the wrong direction. macOS also speeds up scrolling unevenly and turns
 **Shift + scroll** into sideways scrolling, which runs the Minecraft hotbar backwards while you sneak.
-MouseFix fixes all of this. Trackpads and the Magic Mouse are left alone.
+TrueScroll fixes all of this. Trackpads and the Magic Mouse are left alone.
 
 | Setting | What it does |
 |---|---|
@@ -16,7 +16,7 @@ MouseFix fixes all of this. Trackpads and the Magic Mouse are left alone.
 | More → Lines per notch | How far one notch scrolls |
 | More → Minecraft: 1 slot per notch | Exactly one hotbar slot per notch while Minecraft is in front |
 | More → Reverse wheel direction | Flips the mouse wheel only, not the trackpad |
-| More → Open at login | Start MouseFix when you log in (on by default) |
+| More → Open at login | Start TrueScroll when you log in (on by default) |
 
 Everything is on by default except Reverse. Click the mouse icon in the menu bar to change settings.
 
@@ -26,20 +26,20 @@ Works on macOS 13 Ventura or later, on Apple Silicon and Intel Macs.
 
 ### Download
 
-1. Download **[MouseFix.zip](https://github.com/Abel2932/mousefix/releases/latest/download/MouseFix.zip)** and open it to unzip.
-2. Drag **MouseFix** into your **Applications** folder, then open it.
+1. Download **[TrueScroll.zip](https://github.com/Abel2932/truescroll/releases/latest/download/TrueScroll.zip)** and open it to unzip.
+2. Drag **TrueScroll** into your **Applications** folder, then open it.
 3. macOS says it can't verify the app, because it isn't notarized by Apple. Click **Done**, then go to
    **System Settings → Privacy & Security**, scroll down and click **Open Anyway**. You only do this once.
 
 ### Or with one Terminal command (no warning)
 
 ```sh
-curl -fsSL https://raw.githubusercontent.com/Abel2932/mousefix/main/install.sh | sh
+curl -fsSL https://raw.githubusercontent.com/Abel2932/truescroll/main/install.sh | sh
 ```
 
 ### Then allow it
 
-Open **System Settings → Privacy & Security → Accessibility** and turn on **MouseFix**.
+Open **System Settings → Privacy & Security → Accessibility** and turn on **TrueScroll**.
 It needs this to see and correct scroll wheel events. It only watches the scroll wheel and mouse
 buttons, never the keyboard.
 
@@ -48,10 +48,10 @@ It starts working as soon as you do. Updating to a new version asks for the perm
 ## Uninstall
 
 ```sh
-curl -fsSL https://raw.githubusercontent.com/Abel2932/mousefix/main/uninstall.sh | sh
+curl -fsSL https://raw.githubusercontent.com/Abel2932/truescroll/main/uninstall.sh | sh
 ```
 
-Or: click the menu bar icon → **Quit**, turn MouseFix off in **System Settings → General → Login Items**,
+Or: click the menu bar icon → **Quit**, turn TrueScroll off in **System Settings → General → Login Items**,
 and drag it from Applications to the Trash.
 
 ## Notes

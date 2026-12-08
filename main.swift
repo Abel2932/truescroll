@@ -1,4 +1,4 @@
-// MouseFix — a menu-bar app that cleans up scroll events from third-party mice.
+// TrueScroll — a menu-bar app that cleans up scroll events from third-party mice.
 //
 // 1. Drops stray "wrong-way" wheel ticks (encoder bounce) in the middle of a scroll.
 // 2. Removes macOS scroll acceleration so every notch scrolls the same amount.
@@ -222,7 +222,7 @@ final class AppDelegate: NSObject, NSApplicationDelegate, NSMenuDelegate {
 
     func applicationDidFinishLaunching(_ note: Notification) {
         statusItem = NSStatusBar.system.statusItem(withLength: NSStatusItem.variableLength)
-        statusItem.button?.image = NSImage(systemSymbolName: "computermouse", accessibilityDescription: "MouseFix")
+        statusItem.button?.image = NSImage(systemSymbolName: "computermouse", accessibilityDescription: "TrueScroll")
         menu.delegate = self
         statusItem.menu = menu
 
@@ -339,7 +339,7 @@ final class AppDelegate: NSObject, NSApplicationDelegate, NSMenuDelegate {
         } catch {
             let alert = NSAlert()
             alert.messageText = "Couldn't change Open at login"
-            alert.informativeText = "Move MouseFix.app into your Applications folder and try again.\n\n\(error.localizedDescription)"
+            alert.informativeText = "Move TrueScroll.app into your Applications folder and try again.\n\n\(error.localizedDescription)"
             alert.runModal()
         }
     }
